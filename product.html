@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Join MIMI's cafe for a warm, sunlit sanctuary where the rich aroma of freshly ground espresso meets the comforting scent of baked pastries.">
+  <title>Mimi's Cafe</title>
+
+  <!-- Source - https://stackoverflow.com/a/35352133 Posted by 1010, modified by community. 
+  See post 'Timeline' for change history Retrieved 2026-11-19, License - CC BY-SA 3.0
+  -->
+  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+
+  <!-- favicon (image you see as the logo of the site) -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="topnav">
+      <a href="index.html" class="logo">
+        <img src="android-chrome-192x192.png" alt="Mimi's Cafe Logo" width="50" height="50">
+      </a>
+      <nav aria-label="Primary Navigation">
+        <!-- the navigation links, click them to go to a specific page -->
+        <a href="index.html">Home</a>
+        <a href="product.html" class="active">Products</a> <!-- active tells the website to put a particular color based on which page the user is on -->
+        <a href="catalogue.html">Catalogue</a>
+        <a href="aboutus.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-auth">
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">🌙</button>
+        <a href="login.html" class="login-link">Login</a>
+        <a href="register.html" class="login-btn">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="products-page">
+    <h1>Our Menu</h1>
+
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>Latte</h3>
+        <p>Smooth espresso with steamed milk.</p>
+        <span class="price">£4.00</span>
+      </div>
+
+      <div class="menu-card">
+        <h3>Cappuccino</h3>
+        <p>Espresso with steamed milk and foam.</p>
+        <span class="price">£4.50</span>
+      </div>
+
+      <div class="menu-card">
+        <h3>Mocha</h3>
+        <p>Espresso with chocolate and steamed milk.</p>
+        <span class="price">£4.50</span>
+      </div>
+
+      <div class="menu-card">
+        <h3>Matcha Latte</h3>
+        <p>Green tea whisked with warm milk.</p>
+        <span class="price">£4.50</span>
+      </div>
+
+      <div class="menu-card">
+        <h3>Tea</h3>
+        <p>Freshly brewed classic English tea.</p>
+        <span class="price">£3.00</span>
+      </div>
+
+      <div class="menu-card">
+        <h3>Almond Croissant</h3>
+        <p>Flaky pastry filled with almond cream.</p>
+        <span class="price">£3.50</span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <!-- Column 1: Brand -->
+      <div class="footer-col">
+        <h3>Mimi's Cafe</h3>
+        <p>Your cosy neighbourhood spot for freshly roasted coffee, homemade bakes, and good company.</p>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html">Products</a></li>
+          <li><a href="catalogue.html">Catalogue</a></li>
+          <li><a href="aboutus.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Opening Hours & Location -->
+      <div class="footer-col">
+        <h4>Visit Us</h4>
+        <p>12 High Street, Romford</p>
+        <p>Mon – Fri: 7:30 AM – 5:00 PM</p>
+        <p>Sat – Sun: 8:30 AM – 6:00 PM</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Mimi's Cafe. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts (deferred by default with type="module" or defer) -->
+  <script src="script.js" defer></script>
+</body>
+</html>

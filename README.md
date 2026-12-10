@@ -98,3 +98,4 @@ I had problems with styling so i had to use bits of google (AI), i also had issu
 
 I didn't meet some of the requirement for the HTML, CSS, JAVASCRIPT and other, but i tried my best, for the screenshots there were none, but in similarity i used versions(v) in my google drive, to record all the versions of my code. of course there were lots of trial and errors in my code, but thankfully they were all fixed.
 
+Development environment configured successfully
